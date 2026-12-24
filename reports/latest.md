@@ -1,4 +1,4 @@
-# Screener B3 — 2026-12-23
+# Screener B3 — 2026-12-24
 
 *Parâmetros:* `{'universe': 'both', 'top_quantile': 0.5, 'min_invest': None, 'lookback': 20, 'vol_mult': 1.5, 'require_contraction': False}`
 
@@ -8,60 +8,60 @@
 
 | ticker   | origem                          | setor                        |   investment |   quality |   value |   safety |   dividend | oport_grafica   | trend    |   close |   pct_to_level |
 |----------|---------------------------------|------------------------------|--------------|-----------|---------|----------|------------|-----------------|----------|---------|----------------|
-| MDNE3    | SMALL11+DIVO11                  | Imobiliário                  |        77.01 |     73.24 |   89.4  |    56.87 |      78.77 | Não             | Em Baixa |   16.11 |    -18.5541    |
-| JHSF3    | SMALL11+DIVO11                  | Imobiliário                  |        76.54 |     84.87 |   80.41 |    50.95 |      71.23 | Não             | Lateral  |    9.76 |     -8.09793   |
-| CURY3    | BOVA11+SMALL11+DIVO11           | Consumo discricionário       |        74.33 |     90.32 |   49.16 |    48.85 |      86.99 | Não             | Lateral  |   26.45 |     -6.50407   |
-| PSSA3    | BOVA11+AUVP11                   | Insurance                    |        74.09 |     74.87 |   57.34 |   100    |      54.11 | Não             | Em Baixa |   40.07 |     -8.62257   |
-| POMO3    | SMALL11+DIVO11                  | Bens Industriais             |        72.94 |     75.05 |   81.34 |    48.83 |      91.1  | Não             | Em Baixa |    2.91 |    -15.407     |
-| TGMA3    | SMALL11+DIVO11                  | Bens Industriais             |        72.51 |     82.26 |   45.18 |    69.98 |      85.62 | Não             | Em Baixa |   30.85 |     -9.74254   |
-| PETR4    | BOVA11+DIVO11                   | Energia                      |        72.23 |     86.7  |   83.4  |    39.77 |     nan    | Não             | Lateral  |   40.8  |      1.03343   |
-| POMO4    | BOVA11+SMALL11+DIVO11+Carteira  | Bens Industriais             |        71.68 |     75.05 |   78.99 |    48.83 |      82.19 | Não             | Em Baixa |    3.08 |    -14.2061    |
-| VULC3    | SMALL11+DIVO11                  | Consumo discricionário       |        71.67 |     74.07 |   60.98 |    66.91 |      95.21 | Não             | Em Baixa |    8.77 |    -19.3708    |
-| PETR3    | BOVA11+DIVO11                   | Energia                      |        71.16 |     86.7  |   78.84 |    39.77 |     nan    | Não             | Lateral  |   46.25 |      1.13794   |
-| MILS3    | SMALL11                         | Bens Industriais             |        70.82 |     86.37 |   52.11 |    59.58 |      50.68 | Não             | Em Alta  |   16.64 |     -0.0600614 |
-| PLPL3    | SMALL11                         | Consumo discricionário       |        70    |     75.56 |   90.49 |    52.78 |      55.48 | Não             | Em Baixa |    4.37 |     -7.611     |
-| LAVV3    | SMALL11+DIVO11+Carteira         | Imobiliário                  |        67.5  |     64.55 |   62.16 |    55    |      93.84 | Não             | Lateral  |    8.34 |     -7.12694   |
-| DIRR3    | BOVA11+SMALL11+DIVO11           | Consumo discricionário       |        66.92 |     73.21 |   58.02 |    55.75 |      89.04 | Não             | Em Alta  |    9.21 |     -7.99201   |
-| VLID3    | SMALL11+DIVO11                  | Bens Industriais             |        66.38 |     61.59 |   75.38 |    65.52 |      71.92 | Não             | Lateral  |   15.18 |     -7.04225   |
-| CXSE3    | BOVA11+DIVO11+Wishlist+Carteira | Insurance                    |        66.2  |     64.44 |   20.22 |   100    |      81.51 | Não             | Em Baixa |   18.62 |     -7.08583   |
-| PINE4    | SMALL11+DIVO11                  | Produtos financeiros         |        65.74 |     64.63 |   73.26 |    44.14 |      73.97 | Não             | Em Alta  |   11.17 |     -6.52719   |
-| LREN3    | BOVA11+SMALL11                  | Consumo discricionário       |        65.32 |     68.02 |   76.34 |    55.99 |      47.26 | Não             | Em Baixa |    8.8  |    -11.1111    |
-| B3SA3    | BOVA11                          | Produtos financeiros         |        65.14 |     93.54 |   28.46 |   nan    |      36.3  | Não             | Em Alta  |   15.31 |     -7.49244   |
-| LEVE3    | SMALL11+DIVO11                  | Consumo discricionário       |        64.38 |     86.5  |   51.33 |    38.7  |     nan    | Não             | Em Alta  |   31.79 |     -1.89956   |
-| MULT3    | BOVA11+SMALL11                  | Imobiliário                  |        62.77 |     87.09 |   38.38 |    50.32 |      37.67 | Não             | Lateral  |   27.75 |     -7.5       |
-| CMIG4    | BOVA11+DIVO11+AUVP11            | Serviços públicos            |        61.95 |     62.08 |   57.35 |    39.24 |      99.32 | Não             | Lateral  |   11.04 |     -2.4735    |
-| BBSE3    | BOVA11+DIVO11+AUVP11            | Insurance                    |        61.8  |     68.22 |   28.15 |    61    |      90.41 | Não             | Em Baixa |   35.82 |     -2.68949   |
-| VIVA3    | BOVA11+SMALL11                  | Consumo discricionário       |        61.62 |     69.43 |   68.77 |    64.66 |      15.07 | Não             | Em Baixa |   13.91 |    -15.748     |
-| TOTS3    | BOVA11+SMALL11+AUVP11           | Tecnologia de informação     |        61.54 |     85.89 |   31.06 |    51.91 |      11.64 | Não             | Lateral  |   31.41 |    -11.1436    |
-| BBDC3    | BOVA11+DIVO11                   | Produtos financeiros         |        60.24 |     46.82 |   68.3  |    66.43 |      76.71 | Não             | Lateral  |   12.94 |     -8.11454   |
-| PRIO3    | BOVA11                          | Energia                      |        60.21 |     79.69 |   56.82 |    48.19 |       5.48 | Não             | Em Baixa |   56.75 |    -11.3143    |
-| BBDC4    | BOVA11+DIVO11+Wishlist          | Produtos financeiros         |        58.97 |     46.82 |   63.71 |    66.43 |      73.29 | Não             | Lateral  |   14.06 |     -8.70737   |
-| ITUB4    | BOVA11+DIVO11                   | Produtos financeiros         |        58.6  |     57.28 |   35.69 |    70.71 |      63.7  | Não             | Em Baixa |   38.86 |     -8.21918   |
-| ITSA4    | BOVA11+DIVO11+AUVP11+Wishlist   | Financial Services           |        58.51 |     61.33 |   45.04 |   nan    |      77.4  | Não             | Em Baixa |   12.7  |     -8.96057   |
-| WEGE3    | BOVA11+AUVP11+Carteira          | Bens Industriais             |        56.87 |     85.42 |    6.59 |    60.68 |      18.49 | Não             | Em Baixa |   46.93 |     -5.18848   |
-| ABEV3    | BOVA11                          | Bens de primeira necessidade |        56.43 |     78.13 |   16.79 |    67.66 |      54.79 | Não             | Lateral  |   14.89 |     -5.76104   |
-| CPFE3    | BOVA11+DIVO11+AUVP11            | Serviços públicos            |        56.4  |     75.62 |   39.49 |    32.04 |      80.14 | Não             | Em Baixa |   41.76 |     -4.96131   |
-| ISAE4    | BOVA11+DIVO11+AUVP11            | Serviços públicos            |        56.24 |     56.35 |   45.28 |    57.37 |      67.81 | Não             | Lateral  |   25.94 |     -1.65535   |
-| BPAC11   | BOVA11                          | Produtos financeiros         |        55.55 |     60.2  |   35.71 |    66.43 |      23.29 | Não             | Lateral  |   54.25 |     -8.05085   |
-| TAEE11   | BOVA11+SMALL11+DIVO11+AUVP11    | Serviços públicos            |        54.46 |     68.95 |   23.07 |    44.07 |      88.36 | Não             | Em Baixa |   38.87 |     -3.62014   |
-| FLRY3    | BOVA11+SMALL11+DIVO11+AUVP11    | Cuidados de saúde            |        52.97 |     57.54 |   33.59 |    53.16 |      61.64 | Não             | Em Alta  |   21.98 |     -6.36732   |
+| MDNE3    | SMALL11+DIVO11                  | Imobiliário                  |        77.05 |     73.24 |   89.37 |    56.87 |      79.31 | Não             | Em Baixa |   16.19 |    -15.1912    |
+| JHSF3    | SMALL11+DIVO11                  | Imobiliário                  |        76.66 |     84.87 |   80.8  |    50.95 |      71.72 | Não             | Lateral  |    9.74 |     -4.97561   |
+| CURY3    | BOVA11+SMALL11+DIVO11           | Consumo discricionário       |        74.37 |     90.32 |   49.08 |    48.85 |      87.59 | Não             | Em Alta  |   26.75 |     -2.55009   |
+| PSSA3    | BOVA11+AUVP11                   | Insurance                    |        74.18 |     74.87 |   57.61 |   100    |      54.48 | Não             | Em Baixa |   40.32 |     -6.94238   |
+| POMO3    | SMALL11+DIVO11                  | Bens Industriais             |        72.72 |     75.05 |   80.04 |    48.83 |      91.72 | Não             | Em Baixa |    2.95 |     -9.23077   |
+| TGMA3    | SMALL11+DIVO11                  | Bens Industriais             |        72.56 |     82.26 |   45.17 |    69.98 |      86.21 | Não             | Em Baixa |   30.97 |     -8.99206   |
+| PETR4    | BOVA11+DIVO11                   | Energia                      |        72.18 |     86.7  |   83.16 |    39.77 |     nan    | Não             | Lateral  |   41.04 |      0.588239  |
+| POMO4    | BOVA11+SMALL11+DIVO11+Carteira  | Bens Industriais             |        71.68 |     75.05 |   78.43 |    48.83 |      83.45 | Não             | Em Baixa |    3.11 |     -9.85508   |
+| VULC3    | SMALL11+DIVO11                  | Consumo discricionário       |        71.3  |     74.07 |   59.55 |    66.91 |      94.48 | Não             | Em Baixa |    8.89 |    -14.7814    |
+| PETR3    | BOVA11+DIVO11                   | Energia                      |        71.29 |     86.7  |   79.38 |    39.77 |     nan    | Não             | Lateral  |   46.35 |      0.216213  |
+| MILS3    | SMALL11                         | Bens Industriais             |        70.97 |     86.37 |   52.71 |    59.58 |      51.03 | Não             | Em Alta  |   16.64 |     -0.0600614 |
+| PLPL3    | SMALL11                         | Consumo discricionário       |        70.17 |     75.56 |   91.15 |    52.78 |      55.86 | Não             | Lateral  |    4.33 |     -5.25165   |
+| LAVV3    | SMALL11+DIVO11+Carteira         | Imobiliário                  |        67.26 |     64.55 |   61.05 |    55    |      93.79 | Não             | Em Alta  |    8.54 |     -4.89977   |
+| DIRR3    | BOVA11+SMALL11+DIVO11           | Consumo discricionário       |        66.72 |     73.21 |   56.83 |    55.75 |      89.66 | Não             | Em Alta  |    9.38 |     -2.29167   |
+| CXSE3    | BOVA11+DIVO11+Wishlist+Carteira | Insurance                    |        66.36 |     64.44 |   20.43 |   100    |      82.76 | Não             | Em Baixa |   18.82 |     -3.53665   |
+| VLID3    | SMALL11+DIVO11                  | Bens Industriais             |        66.33 |     61.59 |   75.01 |    65.52 |      72.41 | Não             | Lateral  |   15.34 |     -4.125     |
+| LREN3    | BOVA11+SMALL11                  | Consumo discricionário       |        65.64 |     68.02 |   77.69 |    55.99 |      47.59 | Não             | Em Baixa |    8.62 |     -8.68644   |
+| PINE4    | SMALL11+DIVO11                  | Produtos financeiros         |        65.44 |     64.63 |   71.58 |    44.14 |      74.48 | Não             | Em Alta  |   11.5  |     -1.45673   |
+| B3SA3    | BOVA11                          | Produtos financeiros         |        65.2  |     93.54 |   28.59 |   nan    |      36.55 | Não             | Em Alta  |   15.35 |     -5.88595   |
+| LEVE3    | SMALL11+DIVO11                  | Consumo discricionário       |        64.41 |     86.5  |   51.48 |    38.7  |     nan    | Não             | Em Alta  |   32.06 |      0.849325  |
+| MULT3    | BOVA11+SMALL11                  | Imobiliário                  |        62.74 |     87.09 |   38.14 |    50.32 |      37.93 | Não             | Em Alta  |   28.16 |     -3.52861   |
+| CMIG4    | BOVA11+DIVO11+AUVP11            | Serviços públicos            |        62.25 |     62.08 |   58.48 |    39.24 |     100    | Não             | Lateral  |   10.87 |     -2.97694   |
+| TOTS3    | BOVA11+SMALL11+AUVP11           | Tecnologia de informação     |        61.57 |     85.89 |   31.15 |    51.91 |      11.72 | Não             | Lateral  |   31.09 |    -10.7935    |
+| VIVA3    | BOVA11+SMALL11                  | Consumo discricionário       |        61.29 |     69.43 |   67.15 |    64.66 |      15.17 | Não             | Em Baixa |   14.25 |    -11.9283    |
+| BBSE3    | BOVA11+DIVO11+AUVP11            | Insurance                    |        61.26 |     68.22 |   25.37 |    61    |      91.03 | Não             | Em Baixa |   36.26 |     -1.06413   |
+| PRIO3    | BOVA11                          | Energia                      |        60.29 |     79.69 |   57.15 |    48.19 |       5.52 | Não             | Em Baixa |   56.53 |     -9.21792   |
+| BBDC3    | BOVA11+DIVO11                   | Produtos financeiros         |        59.96 |     46.82 |   66.81 |    66.43 |      77.24 | Não             | Lateral  |   13.07 |     -4.17889   |
+| BBDC4    | BOVA11+DIVO11+Wishlist          | Produtos financeiros         |        58.82 |     46.82 |   62.78 |    66.43 |      73.79 | Não             | Lateral  |   14.22 |     -4.69169   |
+| ITUB4    | BOVA11+DIVO11                   | Produtos financeiros         |        58.61 |     57.28 |   35.57 |    70.71 |      64.14 | Não             | Em Baixa |   39.23 |     -5.10402   |
+| ITSA4    | BOVA11+DIVO11+AUVP11+Wishlist   | Financial Services           |        58.45 |     61.33 |   44.59 |   nan    |      77.93 | Não             | Em Baixa |   12.82 |     -5.94278   |
+| WEGE3    | BOVA11+AUVP11+Carteira          | Bens Industriais             |        56.98 |     85.42 |    7.05 |    60.68 |      18.62 | Não             | Em Baixa |   47.09 |     -4.86523   |
+| ABEV3    | BOVA11                          | Bens de primeira necessidade |        56.45 |     78.13 |   16.72 |    67.66 |      55.17 | Não             | Em Baixa |   14.99 |     -5.12814   |
+| ISAE4    | BOVA11+DIVO11+AUVP11            | Serviços públicos            |        56.37 |     56.35 |   45.74 |    57.37 |      68.28 | Não             | Lateral  |   25.9  |     -1.807     |
+| CPFE3    | BOVA11+DIVO11+AUVP11            | Serviços públicos            |        56.34 |     75.62 |   38.75 |    32.04 |      81.38 | Não             | Em Baixa |   42.28 |     -3.77788   |
+| BPAC11   | BOVA11                          | Produtos financeiros         |        55.48 |     60.2  |   35.33 |    66.43 |      23.45 | Não             | Lateral  |   54.89 |     -6.9661    |
+| TAEE11   | BOVA11+SMALL11+DIVO11+AUVP11    | Serviços públicos            |        54.55 |     68.95 |   23.24 |    44.07 |      88.97 | Não             | Em Baixa |   38.96 |     -3.39698   |
+| FLRY3    | BOVA11+SMALL11+DIVO11+AUVP11    | Cuidados de saúde            |        53.09 |     57.54 |   34    |    53.16 |      62.07 | Não             | Lateral  |   21.87 |     -5.84689   |
 
 ## 🏅 Top 15 por Investment Score (universo todo)
 
 | ticker   | origem                         | setor                  |   investment |   quality |   value |   safety |   dividend | oport_grafica   | trend    |
 |----------|--------------------------------|------------------------|--------------|-----------|---------|----------|------------|-----------------|----------|
-| MDNE3    | SMALL11+DIVO11                 | Imobiliário            |        77.01 |     73.24 |   89.4  |    56.87 |      78.77 | Não             | Em Baixa |
-| JHSF3    | SMALL11+DIVO11                 | Imobiliário            |        76.54 |     84.87 |   80.41 |    50.95 |      71.23 | Não             | Lateral  |
-| CURY3    | BOVA11+SMALL11+DIVO11          | Consumo discricionário |        74.33 |     90.32 |   49.16 |    48.85 |      86.99 | Não             | Lateral  |
-| PSSA3    | BOVA11+AUVP11                  | Insurance              |        74.09 |     74.87 |   57.34 |   100    |      54.11 | Não             | Em Baixa |
-| POMO3    | SMALL11+DIVO11                 | Bens Industriais       |        72.94 |     75.05 |   81.34 |    48.83 |      91.1  | Não             | Em Baixa |
-| TGMA3    | SMALL11+DIVO11                 | Bens Industriais       |        72.51 |     82.26 |   45.18 |    69.98 |      85.62 | Não             | Em Baixa |
-| PETR4    | BOVA11+DIVO11                  | Energia                |        72.23 |     86.7  |   83.4  |    39.77 |     nan    | Não             | Lateral  |
-| POMO4    | BOVA11+SMALL11+DIVO11+Carteira | Bens Industriais       |        71.68 |     75.05 |   78.99 |    48.83 |      82.19 | Não             | Em Baixa |
-| VULC3    | SMALL11+DIVO11                 | Consumo discricionário |        71.67 |     74.07 |   60.98 |    66.91 |      95.21 | Não             | Em Baixa |
-| PETR3    | BOVA11+DIVO11                  | Energia                |        71.16 |     86.7  |   78.84 |    39.77 |     nan    | Não             | Lateral  |
-| MILS3    | SMALL11                        | Bens Industriais       |        70.82 |     86.37 |   52.11 |    59.58 |      50.68 | Não             | Em Alta  |
-| PLPL3    | SMALL11                        | Consumo discricionário |        70    |     75.56 |   90.49 |    52.78 |      55.48 | Não             | Em Baixa |
-| BRSR6    | SMALL11+DIVO11                 | Produtos financeiros   |        69.34 |     42.12 |   88.49 |    90.71 |      86.3  | Não             | Em Baixa |
-| RIAA3    | SMALL11                        | Consumo discricionário |        67.67 |     65.64 |   90.61 |    34.7  |      92.47 | Não             | Em Baixa |
-| LAVV3    | SMALL11+DIVO11+Carteira        | Imobiliário            |        67.5  |     64.55 |   62.16 |    55    |      93.84 | Não             | Lateral  |
+| MDNE3    | SMALL11+DIVO11                 | Imobiliário            |        77.05 |     73.24 |   89.37 |    56.87 |      79.31 | Não             | Em Baixa |
+| JHSF3    | SMALL11+DIVO11                 | Imobiliário            |        76.66 |     84.87 |   80.8  |    50.95 |      71.72 | Não             | Lateral  |
+| CURY3    | BOVA11+SMALL11+DIVO11          | Consumo discricionário |        74.37 |     90.32 |   49.08 |    48.85 |      87.59 | Não             | Em Alta  |
+| PSSA3    | BOVA11+AUVP11                  | Insurance              |        74.18 |     74.87 |   57.61 |   100    |      54.48 | Não             | Em Baixa |
+| POMO3    | SMALL11+DIVO11                 | Bens Industriais       |        72.72 |     75.05 |   80.04 |    48.83 |      91.72 | Não             | Em Baixa |
+| TGMA3    | SMALL11+DIVO11                 | Bens Industriais       |        72.56 |     82.26 |   45.17 |    69.98 |      86.21 | Não             | Em Baixa |
+| PETR4    | BOVA11+DIVO11                  | Energia                |        72.18 |     86.7  |   83.16 |    39.77 |     nan    | Não             | Lateral  |
+| POMO4    | BOVA11+SMALL11+DIVO11+Carteira | Bens Industriais       |        71.68 |     75.05 |   78.43 |    48.83 |      83.45 | Não             | Em Baixa |
+| VULC3    | SMALL11+DIVO11                 | Consumo discricionário |        71.3  |     74.07 |   59.55 |    66.91 |      94.48 | Não             | Em Baixa |
+| PETR3    | BOVA11+DIVO11                  | Energia                |        71.29 |     86.7  |   79.38 |    39.77 |     nan    | Não             | Lateral  |
+| MILS3    | SMALL11                        | Bens Industriais       |        70.97 |     86.37 |   52.71 |    59.58 |      51.03 | Não             | Em Alta  |
+| PLPL3    | SMALL11                        | Consumo discricionário |        70.17 |     75.56 |   91.15 |    52.78 |      55.86 | Não             | Lateral  |
+| BRSR6    | SMALL11+DIVO11                 | Produtos financeiros   |        69.16 |     42.12 |   87.43 |    90.71 |      86.9  | Não             | Em Baixa |
+| RIAA3    | SMALL11                        | Consumo discricionário |        67.94 |     65.64 |   90.26 |    34.7  |      96.55 | Não             | Em Baixa |
+| CEAB3    | BOVA11+SMALL11                 | Consumo discricionário |        67.39 |     62.22 |   92.75 |    40.57 |      58.62 | Não             | Lateral  |
