@@ -1,4 +1,4 @@
-# Screener B3 — 2026-12-24
+# Screener B3 — 2026-12-25
 
 *Parâmetros:* `{'universe': 'both', 'top_quantile': 0.5, 'min_invest': None, 'lookback': 20, 'vol_mult': 1.5, 'require_contraction': False}`
 
